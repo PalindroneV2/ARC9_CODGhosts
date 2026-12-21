@@ -1,6 +1,6 @@
 local ATT = {}
 
-ATT.PrintName = "Magpul Back=Up Sights"
+ATT.PrintName = "Magpul Back-Up Sights"
 ATT.CompactName = "MBUS ALT"
 ATT.Icon = Material("entities/gst_generic.png")
 ATT.Description = [["You will aim with sights of iron and you will like it."
@@ -20,8 +20,7 @@ ATT = {}
 ATT.PrintName = "PP-19 Bizon Top Rail."
 ATT.CompactName = "BIZON"
 ATT.Icon = Material("entities/gst_generic.png")
-ATT.Description = [[ A rail that attaches to the sight block and to the lower receiver via the stock mount.
-]]
+ATT.Description = [[A rail that attaches to the sight block and to the lower receiver via the stock mount.]]
 ATT.SortOrder = 0
 ATT.MenuCategory = "ARC9 - Ghosts Attachments"
 ATT.Free = true
@@ -48,9 +47,8 @@ ATT = {}
 ATT.PrintName = "Traditional AK Sight Mount."
 ATT.CompactName = "AKM"
 ATT.Icon = Material("entities/gst_generic.png")
-ATT.Description = [[ A rail that attaches to the side of the  lower receiver, directly drilled into it.
-A lot less rail space.
-]]
+ATT.Description = [[A rail that attaches to the side of the  lower receiver, directly drilled into it.
+A lot less rail space.]]
 ATT.SortOrder = 0
 ATT.MenuCategory = "ARC9 - Ghosts Attachments"
 ATT.Free = true
@@ -79,10 +77,6 @@ ATT.CompactName = [[ACOG GST]]
 ATT.Icon = Material("entities/gst_generic.png", "mips smooth")
 ATT.Description = [[Medium range combat scope for improved precision at longer ranges.
 Belongs to COD Ghosts.]]
-ATT.CustomPros = {
-    ["Zoom Level"] = "4x",
-}
-ATT.CustomCons = {}
 ATT.SortOrder = 4
 ATT.MenuCategory = "ARC9 - Ghosts Attachments"
 ATT.Free = false
@@ -107,6 +101,8 @@ ATT.Sights = {
 }
 
 ATT.RTScope = true
+ATT.RTScopeMagnification = 4
+ATT.RTScopeNew_ShadowScale = 0.85
 ATT.RTScopeSubmatIndex = 3
 ATT.RTScopeFOV = 10
 ATT.RTScopeRes = 512
@@ -116,20 +112,17 @@ ATT.RTScopeReticleScale = 1
 ATT.RTScopeShadowIntensity = 1.5
 ATT.RTScopeNoPP = false
 ATT.RTScopeColorable = true
+ATT.RTScopeNew_ReticleBlackBox = true
 
 ARC9.LoadAttachment(ATT, "gst_optic_acog")
 
 ATT = {}
 
-ATT.PrintName = "GM6 SCOPE"
+ATT.PrintName = "GM6 Lynx Scope"
 ATT.CompactName = [[GM6]]
 ATT.Icon = Material("entities/gst_generic.png", "mips smooth")
 ATT.Description = [[Long range combat scope for improved precision at longer ranges.
 Belongs to COD Ghosts.]]
-ATT.CustomPros = {
-    ["Zoom Level"] = "4x",
-}
-ATT.CustomCons = {}
 ATT.SortOrder = 4
 ATT.MenuCategory = "ARC9 - Ghosts Attachments"
 ATT.Free = false
@@ -154,31 +147,35 @@ ATT.Sights = {
 }
 
 ATT.RTScope = true
+ATT.RTScopeMagnificationMin = 4
+ATT.RTScopeMagnificationMax = 18
+ATT.RTScopeNew_ShadowScale = 1
+ATT.RTScopeAdjustable = true
+ATT.RTScopeAdjustmentLevels = 4
 ATT.RTScopeSubmatIndex = 3
 ATT.RTScopeFOV = 3
 ATT.RTScopeRes = 512
 ATT.RTScopeSurface = Material("models/weapons/arc9/mw3/mw3_optics/hamr_lens")
 ATT.RTScopeReticle = Material("hud/arc9_mwc/scopes/mwc_acog_realism.png", "mips smooth")
-ATT.RTScopeReticleScale = 1
+ATT.RTScopeReticleScale = 2.5
 ATT.RTScopeShadowIntensity = 1.5
 ATT.RTScopeNoPP = false
 ATT.RTScopeColorable = true
+ATT.RTScopeNew_ReticleBlackBox = true
 
 ARC9.LoadAttachment(ATT, "gst_optic_gm6")
 
 ATT = {}
 
-ATT.PrintName = "CNPCX DIGITAL III "
+ATT.PrintName = "CNPCX DIGITAL III"
 ATT.CompactName = [[CNPCX]]
 ATT.Icon = Material("entities/gst_generic.png", "mips smooth")
 ATT.Description = [[COD Ghosts Electronic Sight.
 Provides an electronic crosshair for the user as well as highlighting targets in red.]]
 ATT.CustomPros = {
-    ["Zoom Level"] = "2x",
     ["Clearer sight picture"] = "",
     ["Threat Identification"] = "True"
 }
-ATT.CustomCons = {}
 ATT.SortOrder = 4
 ATT.MenuCategory = "ARC9 - Ghosts Attachments"
 ATT.Free = false
@@ -202,6 +199,9 @@ ATT.Sights = {
 }
 
 ATT.RTScope = true
+ATT.RTCollimator = true
+ATT.RTScopeMagnification = 1.1
+ATT.RTScopeNew_ShadowScale = 1
 ATT.RTScopeSubmatIndex = 1
 ATT.RTScopeFOV = 50
 ATT.RTScopeRes = 1024
@@ -210,6 +210,7 @@ ATT.RTScopeReticleScale = 1.25
 ATT.RTScopeShadowIntensity = 1.5
 ATT.RTScopeNoPP = false
 ATT.RTScopeNoShadow = true
+ATT.RTScopeNew_ReticleBlackBox = true
 
 ATT.RTScopeFLIR = true
 ATT.RTScopeFLIRSolid = false
@@ -247,14 +248,8 @@ ATT = {}
 ATT.PrintName = "CNPCX DIGITAL III Back Up Iron Sight (Back)"
 ATT.CompactName = [[CNPCX BUS]]
 ATT.Icon = Material("entities/gst_generic.png", "mips smooth")
-ATT.Description = [[COD Ghosts Electronic Sight.
-Provides an electronic crosshair for the user as well as highlighting targets in red.]]
-ATT.CustomPros = {
-    ["Zoom Level"] = "2x",
-    ["Clearer sight picture"] = "",
-    ["Threat Identification"] = "True"
-}
-ATT.CustomCons = {}
+ATT.Description = [[Front folding sight produced by CNPCX.
+Functions identically to other iron sights.]]
 ATT.SortOrder = 4
 ATT.MenuCategory = "ARC9 - Ghosts Attachments"
 ATT.Free = false
@@ -285,14 +280,8 @@ ATT = {}
 ATT.PrintName = "CNPCX DIGITAL III Back Up Iron Sight (Front)"
 ATT.CompactName = [[CNPCX BUS]]
 ATT.Icon = Material("entities/gst_generic.png", "mips smooth")
-ATT.Description = [[COD Ghosts Electronic Sight.
-Provides an electronic crosshair for the user as well as highlighting targets in red.]]
-ATT.CustomPros = {
-    ["Zoom Level"] = "2x",
-    ["Clearer sight picture"] = "",
-    ["Threat Identification"] = "True"
-}
-ATT.CustomCons = {}
+ATT.Description = [[Front folding sight produced by CNPCX.
+Functions identically to other iron sights.]]
 ATT.SortOrder = 4
 ATT.MenuCategory = "ARC9 - Ghosts Attachments"
 ATT.Free = false
