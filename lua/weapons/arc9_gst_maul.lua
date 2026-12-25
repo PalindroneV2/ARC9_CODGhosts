@@ -177,7 +177,7 @@ SWEP.ProceduralIronFire = false
 SWEP.CaseBones = {}
 
 SWEP.IronSights = {
-    Pos = Vector(-3.0675, -3, 1.7),
+    Pos = Vector(-4.18, -3, 0.95),
     Ang = Angle(0, .15, 0),
     ViewModelFOV = 60,
     Magnification = 1.1,
