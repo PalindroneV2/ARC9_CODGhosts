@@ -222,6 +222,7 @@ SWEP.CustomizePos = Vector(17, 30, 3.5)
 SWEP.CustomizeAng = Angle(90, 0, 0)
 SWEP.CustomizeSnapshotPos = Vector(2, -15, 0.5)
 SWEP.CustomizeSnapshotAng = Angle(0,0,0)
+SWEP.CustomizeRotateAnchor = Vector(17.5, -4.5, -5)
 
 SWEP.BarrelLength = 0 -- = 9
 

@@ -224,9 +224,10 @@ SWEP.SprintVerticalOffset = false
 SWEP.SprintPos = SWEP.ActivePos
 SWEP.SprintAng = SWEP.ActiveAng
 
-SWEP.CustomizePos = Vector(15, 30, 4)
+SWEP.CustomizePos = Vector(16, 35, 4)
 SWEP.CustomizeAng = Angle(90, 0, 0)
 SWEP.CustomizeSnapshotPos = Vector(0,15,0)
+SWEP.CustomizeRotateAnchor = Vector(15, -2, -5)
 
 SWEP.BarrelLength = 0 -- = 25
 

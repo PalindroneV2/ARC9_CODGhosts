@@ -212,9 +212,10 @@ SWEP.SprintVerticalOffset = false
 SWEP.SprintPos = SWEP.ActivePos
 SWEP.SprintAng = SWEP.ActiveAng
 
-SWEP.CustomizePos = Vector(25, 35, 4)
+SWEP.CustomizePos = Vector(25, 45, 6)
 SWEP.CustomizeAng = Angle(90, 0, 0)
 SWEP.CustomizeSnapshotFOV = 100
+SWEP.CustomizeRotateAnchor = Vector(25, -2, -5)
 
 SWEP.BipodPos = Vector(-4.1, 0, -2)
 SWEP.BipodAng = Angle(0,0,0)
